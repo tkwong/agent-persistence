@@ -1,0 +1,16 @@
+{
+  "name": "agent-persistence",
+  "owner": {
+    "name": "Benjamin Wong"
+  },
+  "metadata": {
+    "description": "Always-on persistence doctrine + a safe Stop-hook backstop for Claude Code agents."
+  },
+  "plugins": [
+    {
+      "name": "agent-persistence",
+      "source": "./",
+      "description": "Stops time-of-day quitting ('park it for tonight') and rule-by-assumption overrides. SessionStart doctrine injection + opt-out Stop-hook backstop."
+    }
+  ]
+}

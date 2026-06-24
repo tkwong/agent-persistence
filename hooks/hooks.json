@@ -1,0 +1,27 @@
+{
+  "description": "Agent Persistence — inject the no-laziness doctrine every session (SessionStart) and nudge the agent to finish instead of parking work for time-of-day reasons (Stop).",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/inject-persistence.sh\"",
+            "async": false
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/stop-guard.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}

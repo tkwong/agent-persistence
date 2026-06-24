@@ -1,0 +1,11 @@
+{
+  "name": "agent-persistence",
+  "description": "Stops Claude from parking unfinished work for time-of-day reasons ('let's continue tomorrow', 'it's late, go to bed') and from silently overriding explicit rules by assumption. Always-on doctrine injection (SessionStart) + a safe, opt-out Stop-hook backstop.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Benjamin Wong"
+  },
+  "repository": "https://github.com/tkwong/agent-persistence",
+  "license": "MIT",
+  "keywords": ["claude-code", "agent", "persistence", "anti-laziness", "hooks", "productivity"]
+}
